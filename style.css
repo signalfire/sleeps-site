@@ -43,6 +43,10 @@ nav.links a:hover, nav.links a[aria-current] { opacity: 1; text-decoration: unde
 .store { display: inline-flex; align-items: center; gap: 12px; padding: 14px 24px; border-radius: 999px;
   background: #fff; color: var(--ink); font-weight: 700; text-decoration: none; font-family: var(--round); }
 .store small { display: block; font-weight: 500; font-size: 13px; color: var(--muted); }
+.store-badge { display: inline-block; line-height: 0; border-radius: 10px; transition: transform .15s ease; }
+.store-badge img { height: 56px; width: auto; display: block; }
+.store-badge:hover { transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) { .store-badge:hover { transform: none; } }
 .soon { display: inline-block; margin-top: 14px; font-size: 15px; opacity: .8; }
 .hero .phone { justify-self: center; width: min(360px, 80vw); margin-bottom: -60px;
   border: 10px solid #0d0f1c; border-radius: 52px; overflow: hidden; box-shadow: 0 30px 80px rgba(10,8,30,.5); }
